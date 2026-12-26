@@ -2,6 +2,12 @@
 
 > **Fase:** Modelo Conceptual + Lógico &nbsp;|&nbsp; **Semana:** 05 de 14
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 📋 Contexto del Negocio
 
 **ConnectPro** es una red social profesional (similar a LinkedIn en su versión básica)

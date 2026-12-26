@@ -2,6 +2,12 @@
 
 > **Fase:** Fundamentos &nbsp;|&nbsp; **Semana:** 01 de 14
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 📋 Contexto del Negocio
 
 La **Biblioteca Comunitaria "El Saber"** necesita digitalizar su gestión. Actualmente

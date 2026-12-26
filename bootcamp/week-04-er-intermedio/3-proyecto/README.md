@@ -4,6 +4,12 @@
 > **Herramienta:** draw.io (app.diagrams.net)  
 > **Entrega:** Hoja de análisis completada + diagrama ER exportado como SVG
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 📋 Contexto del Negocio
 
 **TechSummit** es una plataforma de gestión de conferencias tecnológicas. Organiza
